@@ -1,0 +1,30 @@
+================================================
+             RANCANGAN DAFTAR BUKU
+================================================
+
+Masuk sebagai Pembaca Uji (pembaca)
+
+[ Keluar ]
+
+Cari judul
+[ Laravel                         ]
+
+Kategori
+[ Semua                         v ]
+
+[ Terapkan ]
+
+------------------------------------------------
+Kode       | Judul           | Kategori
+------------------------------------------------
+BK002      | Belajar Laravel | Pemrograman
+------------------------------------------------
+
+KETERANGAN:
+
+1. Pembaca dapat mencari buku berdasarkan judul.
+2. Pembaca dapat memilih kategori buku.
+3. Tombol Terapkan digunakan untuk menjalankan pencarian.
+4. Pembaca hanya dapat melihat daftar buku.
+5. Tidak terdapat tombol Tambah, Ubah, dan Hapus.
+================================================

@@ -1,0 +1,36 @@
+================================================
+              RANCANGAN DAFTAR BUKU
+================================================
+
+Masuk sebagai Administrator
+
+[ Keluar ]
+
+[ + Tambah Buku ]
+
+Cari judul
+[ Laravel                         ]
+
+Kategori
+[ Semua                         v ]
+
+[ Terapkan ]
+
+------------------------------------------------
+Kode       | Judul           | Kategori
+------------------------------------------------
+BK001      | Dasar PHP       | Pemrograman
+BK002      | Belajar Laravel | Pemrograman
+------------------------------------------------
+
+Aksi:
+[ Ubah ] [ Hapus ]
+
+KETERANGAN:
+
+1. Admin dapat melihat seluruh daftar buku.
+2. Admin dapat mencari buku berdasarkan judul.
+3. Admin dapat memfilter buku berdasarkan kategori.
+4. Admin dapat menambahkan buku.
+5. Admin dapat mengubah dan menghapus buku.
+================================================
