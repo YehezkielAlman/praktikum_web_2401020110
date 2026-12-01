@@ -19,7 +19,7 @@ Route::middleware('auth')->group(function () {
         ->name('buku.index');
 
     // Hanya Admin yang boleh mengelola buku
-    Route::middleware('can:kelola-buku')->group(function () {
+    Route::middleware('can:manage-books')->group(function () {
 
         Route::resource('buku', BukuController::class)
             ->except(['index', 'show']);
